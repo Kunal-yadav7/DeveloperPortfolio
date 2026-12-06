@@ -1,0 +1,23 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+
+User Name: kunal
+Computer Name: YADAVPC
+Date: Sun Dec  6 09:11:29 IST 2026
+Current Directory: /c/Users/kunal/DeveloperPortfolio
+
+======================================
+CPU INFORMATION
+======================================
+12th Gen Intel(R) Core(TM) i5-12450H
+
+======================================
+MEMORY INFORMATION
+======================================
+Total Memory: 15.68 GB
+Free Memory: 6.81 GB
+
+======================================
+TOP 3 PROCESSES
+======================================
